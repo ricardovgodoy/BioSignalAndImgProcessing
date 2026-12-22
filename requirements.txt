@@ -1,0 +1,13 @@
+numpy
+scipy
+matplotlib
+pandas
+scikit-image
+scikit-learn
+pooch
+opencv-python
+PyWavelets
+librosa
+medmnist
+gdown
+jupyterlab

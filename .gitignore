@@ -1,0 +1,6 @@
+.ipynb_checkpoints/
+__pycache__/
+# downloaded or created by the notebooks
+assignments/*/processament-sinais-aula2/
+assignments/*/Pratica de python 2/
+assignments/*/*.jpg
